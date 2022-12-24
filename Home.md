@@ -1,30 +1,23 @@
 **[Driprelease User Guide](#driprelease-user-guide) 1**
 
-[How it works](#_o9qkkq39dnx9) 2
+[How it works](#_o9qkkq39dnx9) 
+[Configuration](#configuration) 
+[How to use it](#how-to-use-it) 
+[Stay available](#stay-available) 
+[Hide Unselected](#hide-unselected) 
+[Activities per session](#activities-per-session) 
+[Public Holidays](#public-holidays) 
+[Logging](#logging) 
+[The student view](#the-student-view) 
+[Updating settings](#updating-settings) 
 
-[Configuration](#configuration) 2
+**[Appendix](#appendix) 
 
-[How to use it](#how-to-use-it) 3
-[Stay available](#stay-available) 4
-
-[Hide Unselected](#hide-unselected) 4
-[Activities per session](#activities-per-session) 4
-[Public Holidays](#public-holidays) 5
-[Logging](#logging) 5
-[The student view](#the-student-view) 5
-[Updating settings](#updating-settings) 5
-
-**[Appendix](#appendix) 6**
-
-> [Quiz Timing](#quiz-timing) 6
->
-> [Internationalisation](#internationalisation) 6
->
-> [Automated tests and CI](#automated-tests-and-ci) 6
->
-> [Source Code](#source-code) 6
->
-> [Privacy](#privacy) 7
+[Quiz Timing](#quiz-timing) 
+[Internationalisation](#internationalisation) 
+[Automated tests and CI](#automated-tests-and-ci) 
+[Source Code](#source-code) 
+[Privacy](#privacy) 
 
 Driprelease User Guide
 ----------------------
@@ -60,17 +53,12 @@ availability criteria. The modifications to availability are the
 equivalent of going into each activity and editing the availability
 setting like this.
 
-![](media/image3.png){width="6.267716535433071in"
-height="2.263888888888889in"}
 
 It will overwrite any existing date based availability settings.
 
 ### Configuration 
 
 This settings form is presented during installation
-
-![](media/image4.png){width="6.267716535433071in"
-height="3.0555555555555554in"}
 
 This will set the global defaults for each time Driprelease is run on a
 new course. These settings can be changed later by an admin from the
@@ -86,8 +74,6 @@ It is available only to someone with course update capability, typically
 an editing teacher. It can be viewed from the course admin menu as in
 this screenshot.
 
-![](media/image2.png){width="6.267716535433071in"
-height="4.236111111111111in"}
 
 When loaded the user can set the start and end dates for the sessions,
 how many activities per session, what the repeat frequency of the
@@ -96,8 +82,6 @@ These values are stored on a per course basis. The first time it is
 accessed for a course the fields at the top of the course Repeat
 frequency and Activities per session will be set to global defaults.
 
-![](media/image1.png){width="6.267716535433071in"
-height="4.527777777777778in"}
 
 ### Stay available
 
@@ -139,8 +123,7 @@ yourmoodle.com/report/log/index.php?id=0
 
 as in this screenshot.
 
-![](media/image5.png){width="6.267716535433071in"
-height="1.3888888888888888in"}
+
 
 ### 
 
