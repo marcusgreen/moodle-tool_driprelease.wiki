@@ -1,24 +1,18 @@
 **[Driprelease User Guide](#driprelease-user-guide) 1**
 
-> [How it works](#_o9qkkq39dnx9) 2
->
-> [Configuration](#configuration) 2
->
-> [How to use it](#how-to-use-it) 3
->
-> [Stay available](#stay-available) 4
->
-> [Hide Unselected](#hide-unselected) 4
->
-> [Activities per session](#activities-per-session) 4
->
-> [Public Holidays](#public-holidays) 5
->
-> [Logging](#logging) 5
->
-> [The student view](#the-student-view) 5
->
-> [Updating settings](#updating-settings) 5
+[How it works](#_o9qkkq39dnx9) 2
+
+[Configuration](#configuration) 2
+
+[How to use it](#how-to-use-it) 3
+[Stay available](#stay-available) 4
+
+[Hide Unselected](#hide-unselected) 4
+[Activities per session](#activities-per-session) 4
+[Public Holidays](#public-holidays) 5
+[Logging](#logging) 5
+[The student view](#the-student-view) 5
+[Updating settings](#updating-settings) 5
 
 **[Appendix](#appendix) 6**
 
