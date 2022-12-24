@@ -1,6 +1,8 @@
-**[Driprelease User Guide](#driprelease-user-guide) 1**
+# [Driprelease User Guide](#driprelease-user-guide)
 
-[How it works](#_o9qkkq39dnx9) 
+[The problem](#the-problem)
+
+[How it works](#How-it-works) 
 
 [Configuration](#configuration) 
 
@@ -20,7 +22,7 @@
 
 [Updating settings](#updating-settings) 
 
-**[Appendix](#appendix) 
+## [Appendix](#appendix) 
 
 [Quiz Timing](#quiz-timing) 
 
@@ -44,10 +46,10 @@ benefit that students see a less cluttered course page and don't spend
 time re-visiting items. The classic example of this is to display a new
 quiz each day.
 
-The Moodle function I will refer to as "availability", but it also comes
-under the title "Restrict access"
+The Moodle function I will refer to as "availability", is also described in places as 
+"Restrict access"
 
-[[https://docs.moodle.org/en/Restrict\_access\_settings]{.underline}](https://docs.moodle.org/en/Restrict_access_settings)
+[[https://docs.moodle.org/en/Restrict\_access\_settings]](https://docs.moodle.org/en/Restrict_access_settings)
 
 Setting the availability of a course item such as the start and end
 dates requires multiple clicks, around 10 per item. Given a large number
@@ -136,8 +138,6 @@ yourmoodle.com/report/log/index.php?id=0
 
 as in this screenshot.
 
-
-
 ### 
 
 ### The student view
@@ -151,7 +151,7 @@ checking the option to "Stay available after session finish"
 Configuration settings can be updated by viewing the following link as
 admin (replace yourmoodle.org with the url of your installation.
 
-[[http://yourmoodle.org/admin/settings.php?section=tool\_driprelease\_settings]{.underline}](http://yourmoodle.org/admin/settings.php?section=tool_driprelease_settings)
+[[http://yourmoodle.org/admin/settings.php?section=tool\_driprelease\_settings]](http://yourmoodle.org/admin/settings.php?section=tool_driprelease_settings)
 
 Appendix
 --------
@@ -167,7 +167,7 @@ means it can be adapted in the future to modules other than Quiz.
 As per Moodle development standards all strings shown to users are
 stored in a language file which defaults to English.
 
-[[https://docs.moodle.org/dev/String\_API\#Overview]{.underline}](https://docs.moodle.org/dev/String_API#Overview)
+[[https://docs.moodle.org/dev/String\_API\#Overview]](https://docs.moodle.org/dev/String_API#Overview)
 
 The default strings are stored in the file
 
@@ -205,7 +205,7 @@ developer to maintain.
 The source code is publicly available at the Github source code control
 system at
 
-[[https://github.com/marcusgreen/moodle-tool\_driprelease]{.underline}](https://github.com/marcusgreen/moodle-tool_driprelease)
+[[https://github.com/marcusgreen/moodle-tool\_driprelease]](https://github.com/marcusgreen/moodle-tool_driprelease)
 
 This way of storing code means it is possible to see all changes over
 time and to create branches for testing before merging back with the
