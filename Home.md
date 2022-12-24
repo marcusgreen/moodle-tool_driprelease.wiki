@@ -1,22 +1,35 @@
 **[Driprelease User Guide](#driprelease-user-guide) 1**
 
 [How it works](#_o9qkkq39dnx9) 
+
 [Configuration](#configuration) 
+
 [How to use it](#how-to-use-it) 
+
 [Stay available](#stay-available) 
+
 [Hide Unselected](#hide-unselected) 
+
 [Activities per session](#activities-per-session) 
+
 [Public Holidays](#public-holidays) 
+
 [Logging](#logging) 
+
 [The student view](#the-student-view) 
+
 [Updating settings](#updating-settings) 
 
 **[Appendix](#appendix) 
 
 [Quiz Timing](#quiz-timing) 
+
 [Internationalisation](#internationalisation) 
+
 [Automated tests and CI](#automated-tests-and-ci) 
+
 [Source Code](#source-code) 
+
 [Privacy](#privacy) 
 
 Driprelease User Guide
