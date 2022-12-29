@@ -92,6 +92,7 @@ It is available only to someone with course update capability, typically
 an editing teacher. It can be viewed from the course admin menu as in
 this screenshot.
 
+![Course menu](https://github.com/marcusgreen/moodle-tool_driprelease/blob/main/docs/images/test_course.png)
 
 When loaded the user can set the start and end dates for the sessions,
 how many activities per session, what the repeat frequency of the
@@ -100,6 +101,7 @@ These values are stored on a per course basis. The first time it is
 accessed for a course the fields at the top of the course Repeat
 frequency and Activities per session will be set to global defaults.
 
+![Selection form](https://github.com/marcusgreen/moodle-tool_driprelease/blob/main/docs/images/selection_form.png)
 
 ### Stay available
 
@@ -140,6 +142,7 @@ Driprelease updated. These will appear in the logs
 yourmoodle.com/report/log/index.php?id=0
 
 as in this screenshot.
+![Log report](https://github.com/marcusgreen/moodle-tool_driprelease/blob/main/docs/images/log_report.png)
 
 ### 
 
