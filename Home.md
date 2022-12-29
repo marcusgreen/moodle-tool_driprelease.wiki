@@ -80,7 +80,7 @@ This will set the global defaults for each time Driprelease is run on a
 new course. These settings can be changed later by an admin from the
 url.
 
-[[http://yourmoodle.com/admin/settings.php?section=tool\_driprelease\_settings]](http://yourmoodle.com/admin/settings.php?section=tool_driprelease_settings)
+[http://yourmoodle.com/admin/settings.php?section=tool\_driprelease\_settings](http://yourmoodle.com/admin/settings.php?section=tool_driprelease_settings)
 
 ### 
 
