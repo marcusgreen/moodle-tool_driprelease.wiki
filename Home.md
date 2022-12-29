@@ -68,6 +68,7 @@ availability criteria. The modifications to availability are the
 equivalent of going into each activity and editing the availability
 setting like this.
 
+![Restrict access](https://github.com/marcusgreen/moodle-tool_driprelease/blob/main/docs/images/restrict_access.png)
 
 It will overwrite any existing date based availability settings.
 
@@ -79,7 +80,7 @@ This will set the global defaults for each time Driprelease is run on a
 new course. These settings can be changed later by an admin from the
 url.
 
-[[http://yourmoodle.com/admin/settings.php?section=tool\_driprelease\_settings]{.underline}](http://yourmoodle.com/admin/settings.php?section=tool_driprelease_settings)
+[[http://yourmoodle.com/admin/settings.php?section=tool\_driprelease\_settings]](http://yourmoodle.com/admin/settings.php?section=tool_driprelease_settings)
 
 ### 
 
