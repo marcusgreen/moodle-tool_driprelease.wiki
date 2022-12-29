@@ -49,7 +49,7 @@ quiz each day.
 The Moodle function I will refer to as "availability", is also described in places as 
 "Restrict access"
 
-[[https://docs.moodle.org/en/Restrict\_access\_settings]](https://docs.moodle.org/en/Restrict_access_settings)
+[https://docs.moodle.org/en/Restrict\_access\_settings](https://docs.moodle.org/en/Restrict_access_settings)
 
 Setting the availability of a course item such as the start and end
 dates requires multiple clicks, around 10 per item. Given a large number
@@ -75,6 +75,8 @@ It will overwrite any existing date based availability settings.
 ### Configuration 
 
 This settings form is presented during installation
+
+![settings form](https://github.com/marcusgreen/moodle-tool_driprelease/blob/main/docs/images/driprelease_settings.png)
 
 This will set the global defaults for each time Driprelease is run on a
 new course. These settings can be changed later by an admin from the
@@ -152,7 +154,7 @@ checking the option to "Stay available after session finish"
 Configuration settings can be updated by viewing the following link as
 admin (replace yourmoodle.org with the url of your installation.
 
-[[http://yourmoodle.org/admin/settings.php?section=tool\_driprelease\_settings]](http://yourmoodle.org/admin/settings.php?section=tool_driprelease_settings)
+[http://yourmoodle.org/admin/settings.php?section=tool\_driprelease\_settings](http://yourmoodle.org/admin/settings.php?section=tool_driprelease_settings)
 
 Appendix
 --------
@@ -168,7 +170,7 @@ means it can be adapted in the future to modules other than Quiz.
 As per Moodle development standards all strings shown to users are
 stored in a language file which defaults to English.
 
-[[https://docs.moodle.org/dev/String\_API\#Overview]](https://docs.moodle.org/dev/String_API#Overview)
+[https://docs.moodle.org/dev/String\_API\#Overview](https://docs.moodle.org/dev/String_API#Overview)
 
 The default strings are stored in the file
 
@@ -206,7 +208,7 @@ developer to maintain.
 The source code is publicly available at the Github source code control
 system at
 
-[[https://github.com/marcusgreen/moodle-tool\_driprelease]](https://github.com/marcusgreen/moodle-tool_driprelease)
+[https://github.com/marcusgreen/moodle-tool\_driprelease](https://github.com/marcusgreen/moodle-tool_driprelease)
 
 This way of storing code means it is possible to see all changes over
 time and to create branches for testing before merging back with the
