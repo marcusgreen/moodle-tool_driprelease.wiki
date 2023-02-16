@@ -84,8 +84,6 @@ url.
 
 [http://yourmoodle.com/admin/settings.php?section=tool\_driprelease\_settings](http://yourmoodle.com/admin/settings.php?section=tool_driprelease_settings)
 
-### 
-
 ### How to use it
 
 It is available only to someone with course update capability, typically
@@ -102,6 +100,22 @@ accessed for a course the fields at the top of the course Repeat
 frequency and Activities per session will be set to global defaults.
 
 ![Selection form](https://github.com/marcusgreen/moodle-tool_driprelease/blob/main/docs/images/driprelease.png)
+
+
+### Activities per session
+
+If one of your items is not selected it will result in a session with
+fewer activities. For example
+
+if a course is set for 3 activities per session and one is unselected in
+the first session, that session will end up with only 2 activities. To
+fix this, return to editing the course and move the unselected one to
+the bottom of the course. Then go back into Driprelease, check the
+sequence displayed and save.
+
+### Session length
+
+Length in days of each session. If session length is 7 days and activities per session is set to 5, there would be 5 quizzes available per week.
 
 ### Show more
 
@@ -127,16 +141,6 @@ Clear the availability settings for any unselected items
 Unavailable items are displayed but users cannot click into them
 
 
-### Activities per session
-
-If one of your items is not selected it will result in a session with
-fewer activities. For example
-
-if a course is set for 3 activities per session and one is unselected in
-the first session, that session will end up with only 2 activities. To
-fix this, return to editing the course and move the unselected one to
-the bottom of the course. Then go back into Driprelease, check the
-sequence displayed and save.
 
 ### Public Holidays
 
