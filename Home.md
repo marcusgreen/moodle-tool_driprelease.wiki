@@ -120,6 +120,13 @@ Any items not selected will be hidden from student view. This may be
 useful if there are many more activities than are required for an
 overall session.
 
+### Reset unselected
+Clear the availability settings for any unselected items
+
+### Display disabled
+Unavailable items are displayed but users cannot click into them
+
+
 ### Activities per session
 
 If one of your items is not selected it will result in a session with
