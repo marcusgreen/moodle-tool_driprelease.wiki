@@ -101,7 +101,7 @@ These values are stored on a per course basis. The first time it is
 accessed for a course the fields at the top of the course Repeat
 frequency and Activities per session will be set to global defaults.
 
-![Selection form](https://github.com/marcusgreen/moodle-tool_driprelease/blob/main/docs/images/selection_form.png)
+![Selection form](https://github.com/marcusgreen/moodle-tool_driprelease/blob/main/docs/images/driprelease.png)
 
 ### Stay available
 
