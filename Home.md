@@ -103,6 +103,11 @@ frequency and Activities per session will be set to global defaults.
 
 ![Selection form](https://github.com/marcusgreen/moodle-tool_driprelease/blob/main/docs/images/driprelease.png)
 
+### Show more
+
+![Additional checkboxes](https://github.com/marcusgreen/moodle-tool_driprelease/blob/main/docs/images/showmore.png)
+
+
 ### Stay available
 
 No closing date will be set. The activity (and grade in the gradebook),
