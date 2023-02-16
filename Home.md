@@ -115,7 +115,7 @@ sequence displayed and save.
 
 ### Session length
 
-Length in days of each session. If session length is 7 days and activities per session is set to 5, there would be 5 quizzes available per week.
+Length in days of each session. For example if session length is 7 days and activities per session is set to 5, there would be 5 quizzes available per week.
 
 ### Show more
 
